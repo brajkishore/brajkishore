@@ -6,6 +6,6 @@ Founder of [Avyxon AI Labs](https://avyxon.ai) — enterprise-grade agentic AI s
 
 **Interactive engineering guides** — [Agentic Engineering](https://brajkishore.com/agentic) (`brajkishore.com/agentic`), [ML Foundations](https://brajkishore.com/ml), and [The AI PM Guide](https://brajkishore.com/ai-pm).
 
-More: [brajkishore.com](https://brajkishore.com) · [LinkedIn](https://in.linkedin.com/in/brajkishoresagar) · [X](https://x.com/bybraj) · [Substack](https://substack.com/@brajinsights) · [YouTube](https://www.youtube.com/@brajkishore32) · [Topmate](https://topmate.io/brajkishore)
+More: [brajkishore.com](https://brajkishore.com) · [Schedule a Call](https://calendly.com/brajkishore) · [LinkedIn](https://in.linkedin.com/in/brajkishoresagar) · [X](https://x.com/bybraj) · [Substack](https://substack.com/@brajinsights) · [YouTube](https://www.youtube.com/@brajkishore32) · [Topmate](https://topmate.io/brajkishore)
 
 *Think Big, Start Small & Scale Fast.*
